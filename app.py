@@ -8,9 +8,9 @@ from tensorflow.keras.models import load_model
 st.set_page_config(page_title="Fuel Efficiency Predictor", page_icon="🚗")
 
 # Load model
-model = load_model("model.keras", compile=False)
+model = load_model("model/model.keras", compile=False)
 
-scaler = pickle.load(open("scaler.pkl", "rb"))
+scaler = pickle.load(open("model/scaler.pkl", "rb"))
 
 # Title
 st.title("🚗 Fuel Efficiency Prediction App")
